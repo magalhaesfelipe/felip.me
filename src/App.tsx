@@ -1,11 +1,12 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import { RootLayout } from './pages/RootLayout';
-import { Home } from './pages/Home';
-import { Works } from './pages/Works';
 import { Articles } from './pages/Articles';
 import { Contact } from './pages/Contact';
-import { TheDeceivingLayout } from './pages/articles/TheDeceptiveLayout';
+import { Home } from './pages/Home';
 import { NotFound } from './pages/NotFound';
+import { RootLayout } from './pages/RootLayout';
+import { Works } from './pages/Works';
+import { HowToFindTheLongestStreak } from './pages/articles/HowToFindTheLongestStreak';
+import { TheDeceivingLayout } from './pages/articles/TheDeceptiveLayout';
 
 export const App = () => {
 	return (
@@ -16,6 +17,11 @@ export const App = () => {
 					<Route path='/contact-me' element={<Contact />} />
 					<Route path='/articles' element={<Articles />} />
 					<Route path='/works' element={<Works />} />
+					{/* Articles */}
+					<Route
+						path='/articles/how-to-find-the-longest-streak'
+						element={<HowToFindTheLongestStreak />}
+					/>
 					<Route
 						path='/articles/the-deceptive-layout'
 						element={<TheDeceivingLayout />}
