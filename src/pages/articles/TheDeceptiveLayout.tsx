@@ -6,36 +6,33 @@ export const TheDeceivingLayout = () => {
 
 	return (
 		<div>
-			<header className='h-15 border-b border-white/5'></header>
-			<main
-				className='h-full relative isolate z-10 w-full grid grid-cols-[4%_1fr_2.5fr_1fr_4%]
-  after:absolute after:inset-x-0 after:bottom-0 after:z-20 after:border-b after:border-base-darker after:pointer-events-none'
-			>
-				<div className='border-r border-white/5'></div>
+			<header className='h-15 border-white/5 border-b'></header>
+			<main className='relative isolate z-10 grid h-full w-full grid-cols-[4%_1fr_2.5fr_1fr_4%] after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:z-20 after:border-base-darker after:border-b'>
+				<div className='border-white/5 border-r'></div>
 				<div></div>
 
-				<div className='px-10 pt-15 pb-30 flex flex-col gap-6'>
+				<div className='flex flex-col gap-6 px-10 pt-15 pb-30'>
 					{/* Title */}
 					<div className='mb-5'>
-						<h1 className='text-highlight text-5xl font-playfair'>
+						<h1 className='font-playfair text-5xl text-highlight'>
 							The Deceptive Layout
 						</h1>
-						<span className='text-[13px] pl-1 tracking-widest'>
+						<span className='pl-1 text-[13px] tracking-widest'>
 							NOV 11, 2026
 						</span>
 					</div>
 
-					<span className='leading-6.5 tracking-[0.02em] text-[16px]'>
+					<span className='text-[16px] leading-6.5 tracking-[0.02em]'>
 						How a seemingly simple layout got me to use recursion to get it
 						done. My platform Elit Wallpapers needed to render image categories
 						and sub-categories, but that, proved to be a challenge.
 					</span>
 
 					<div>
-						<h3 className='font-medium mb-6 text-2xl text-highlight'>
+						<h3 className='mb-6 font-medium text-2xl text-highlight'>
 							What I Needed
 						</h3>
-						<p className='leading-6.5 tracking-[0.02em] text-[16px]'>
+						<p className='text-[16px] leading-6.5 tracking-[0.02em]'>
 							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
 							eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
 							enim ad minim veniam, quis nostrud exercitation ullamco laboris
@@ -49,10 +46,10 @@ export const TheDeceivingLayout = () => {
 					</div>
 
 					<div>
-						<h3 className='font-medium mb-6 text-2xl text-highlight'>
+						<h3 className='mb-6 font-medium text-2xl text-highlight'>
 							First Try
 						</h3>
-						<p className='leading-6.5 tracking-[0.02em] text-[16px]'>
+						<p className='text-[16px] leading-6.5 tracking-[0.02em]'>
 							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
 							eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
 							enim ad minim veniam, quis nostrud exercitation ullamco laboris
@@ -66,10 +63,10 @@ export const TheDeceivingLayout = () => {
 					</div>
 
 					<div>
-						<h3 className='font-medium mb-6 text-2xl text-highlight'>
+						<h3 className='mb-6 font-medium text-2xl text-highlight'>
 							The Idea
 						</h3>
-						<p className='leading-6.5 tracking-[0.02em] text-[16px]'>
+						<p className='text-[16px] leading-6.5 tracking-[0.02em]'>
 							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
 							eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
 							enim ad minim veniam, quis nostrud exercitation ullamco laboris
@@ -93,7 +90,7 @@ export const TheDeceivingLayout = () => {
 						/>
 						<button
 							onClick={() => navigate('/articles')}
-							className='cursor-pointer border-b-2 hover:border-highlight hover:text-highlight border-white/10 px-1 transition duration-300'
+							className='cursor-pointer border-white/10 border-b-2 px-1 transition duration-300 hover:border-highlight hover:text-highlight'
 						>
 							cd <strong className='tracking-[0.15em]'>..</strong>
 						</button>
