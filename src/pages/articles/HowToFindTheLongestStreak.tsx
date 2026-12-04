@@ -2,6 +2,7 @@ import { Icon } from '@iconify/react';
 import { useNavigate } from 'react-router-dom';
 import screenShot1 from '../../assets/screenshots/articles/Screenshot_20261204_145054.png';
 import screenShot2 from '../../assets/screenshots/articles/Screenshot_20261204_155107.png';
+import screenShot3 from '../../assets/screenshots/articles/Screenshot_20261204_183240.png';
 const consoleCode =
 	"console.log(`creating a new streak object for: ${dayWithAmount} because it's not -1d(before) or +1d(after): ${sd}`);";
 
@@ -390,6 +391,16 @@ return streaks;
 							variable `isInsideAnyStreak` by the end to determine if we should
 							create a new one.
 						</p>
+						<br />
+						<p>The result:</p>
+						<br />
+						<div className='mb-7 flex flex-col items-center gap-2'>
+							<img src={screenShot3} alt='' />
+							<p className='text-white/30 text-xs'>
+								Logs showing the right result now, which is only two streaks,
+								one for "2026-11-24" and another for "2026-12-01 • 2026-12-02".
+							</p>
+						</div>
 
 						<br />
 						<p>
