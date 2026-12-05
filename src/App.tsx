@@ -5,8 +5,8 @@ import { Home } from './pages/Home';
 import { NotFound } from './pages/NotFound';
 import { RootLayout } from './pages/RootLayout';
 import { Works } from './pages/Works';
-import { HowToFindTheLongestStreak } from './pages/articles/HowToFindTheLongestStreak';
 import { TheDeceivingLayout } from './pages/articles/TheDeceptiveLayout';
+import { HowToFindTheLongestStreak } from './pages/articles/how-to-find-the-longest-streak/HowToFindTheLongestStreak';
 
 export const App = () => {
 	return (
