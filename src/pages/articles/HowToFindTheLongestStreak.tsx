@@ -1,15 +1,13 @@
 import { Icon } from '@iconify/react';
 import { useNavigate } from 'react-router-dom';
+import screenShot4 from '../../assets/screenshots/articles/Screenshot_20261204_144834.png';
 import screenShot1 from '../../assets/screenshots/articles/Screenshot_20261204_145054.png';
 import screenShot2 from '../../assets/screenshots/articles/Screenshot_20261204_155107.png';
 import screenShot3 from '../../assets/screenshots/articles/Screenshot_20261204_183240.png';
+
 const consoleCode =
 	"console.log(`creating a new streak object for: ${dayWithAmount} because it's not -1d(before) or +1d(after): ${sd}`);";
-
-export const HowToFindTheLongestStreak = () => {
-	const navigate = useNavigate();
-
-	const firstTryCode = `function calculateStreakInfo() {
+const firstTryCode = `function calculateStreakInfo() {
   let streaks = [];
 
   for (let x = 0; x < totalEntries.length; x++) {
@@ -56,8 +54,7 @@ export const HowToFindTheLongestStreak = () => {
 
   return streaks;
 }`;
-
-	const secondTryCode = `function calculateStreakInfo() {
+const secondTryCode = `function calculateStreakInfo() {
 let streaks = [];
 
 for (let x = 0; x < totalEntries.length; x++) {
@@ -136,6 +133,8 @@ console.log('streaks: ', streaks);
 
 return streaks;
 }`;
+export const HowToFindTheLongestStreak = () => {
+	const navigate = useNavigate();
 
 	const findingLongestStreakCodeSnippet = `
 	function findLongestStreak() {
@@ -214,6 +213,13 @@ return streaks;
 							After having that setup, it would be easy to find the longest
 							streak, by looping through the array and checking the length of
 							`days` inside each streak object.
+						</p>
+					</div>
+
+					<div className='mb-7 flex flex-col items-center gap-2'>
+						<img src={screenShot4} alt='' />
+						<p className='text-white/30 text-xs'>
+							Some doodles I made to figure out the right data structure.
 						</p>
 					</div>
 
@@ -433,7 +439,7 @@ return streaks;
 							― Magalhães, Felipe
 							<strong className='mt-1 ml-2 font-medium text-white/30 text-xs'>
 								{' '}
-								Last update Dec 4, 2026
+								Last update Dec 5, 2026
 							</strong>
 						</span>
 					</div>
