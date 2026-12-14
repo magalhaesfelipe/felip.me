@@ -13,10 +13,10 @@ export const Works = () => {
 				<div className='flex flex-col items-center gap-15 p-[10%] pt-[5%]'>
 					<div className='grid w-full grid-cols-3 gap-5 *:border *:border-white/5'>
 						{/* Cards */}
-						{myProjects.map((project, i) => {
+						{myProjects.map((project) => {
 							return (
 								<div
-									key={i}
+									key={project.id}
 									className='group/outer hover:-translate-y-2 grid grid-rows-[1fr_1.5fr_1fr] items-center justify-center gap-1 rounded-[20px] p-5 transition duration-400 [corner-shape:bevel] hover:scale-105'
 								>
 									<div className='flex flex-col items-center gap-2 px-3'>
@@ -54,9 +54,9 @@ export const Works = () => {
 											</a>
 										)}
 
-										{project?.repoLinks?.map((rl, i) => (
+										{project?.repoLinks?.map((rl) => (
 											<a
-												key={i}
+												key={rl.url}
 												href={rl?.url}
 												target='_blank'
 												rel='noopener noreferrer'
