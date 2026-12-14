@@ -1,5 +1,5 @@
-import { useNavigate } from 'react-router-dom';
 import { Icon } from '@iconify/react';
+import { useNavigate } from 'react-router-dom';
 import { myProjects } from '../constants/my_projects.ts';
 
 export const Works = () => {
@@ -7,23 +7,20 @@ export const Works = () => {
 
 	return (
 		<div className='w-full'>
-			<main
-				className='relative  isolate z-10 w-full grid grid-cols-[7%_1fr_7%]
-  after:absolute after:inset-x-0 after:bottom-0 after:z-20 after:border-b after:border-base-darker after:pointer-events-none'
-			>
-				<div></div>
+			<main className='relative isolate z-10 grid w-full grid-cols-[7%_1fr_7%] after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:z-20 after:border-base-darker after:border-b'>
+				<div />
 
-				<div className='pt-[5%] p-[10%] flex flex-col items-center gap-15'>
+				<div className='flex flex-col items-center gap-15 p-[10%] pt-[5%]'>
 					<div className='grid w-full grid-cols-3 gap-5 *:border *:border-white/5'>
 						{/* Cards */}
 						{myProjects.map((project, i) => {
 							return (
 								<div
 									key={i}
-									className='p-5 grid rounded-[20px] [corner-shape:bevel] grid-rows-[1fr_1.5fr_1fr] gap-1 items-center justify-center group/outer hover:scale-105 hover:-translate-y-2 transition duration-400'
+									className='group/outer hover:-translate-y-2 grid grid-rows-[1fr_1.5fr_1fr] items-center justify-center gap-1 rounded-[20px] p-5 transition duration-400 [corner-shape:bevel] hover:scale-105'
 								>
-									<div className='flex flex-col px-3 gap-2 items-center'>
-										<h3 className='uppercase font-playfair text-highlight-dark  group-hover/outer:text-highlight-light transition duration-400 font-semibold text-[17px] tracking-[0.2em]'>
+									<div className='flex flex-col items-center gap-2 px-3'>
+										<h3 className='font-playfair font-semibold text-[17px] text-highlight-dark uppercase tracking-[0.2em] transition duration-400 group-hover/outer:text-highlight-light'>
 											{project?.title || '-'}
 										</h3>
 
@@ -33,25 +30,25 @@ export const Works = () => {
 									</div>
 
 									{/* Icon */}
-									<div className='flex justify-center items-center py-3'>
+									<div className='flex items-center justify-center py-3'>
 										{project?.isCustomIcon ? (
-											<project.icon className='size-32 group-hover/outer:text-highlight transition duration-400' />
+											<project.icon className='size-32 transition duration-400 group-hover/outer:text-highlight' />
 										) : (
 											<Icon
 												icon={project.icon as string}
-												className='size-30 group-hover/outer:text-highlight transition-colors duration-400'
+												className='size-30 transition-colors duration-400 group-hover/outer:text-highlight'
 											/>
 										)}
 									</div>
 
 									{/* Buttons */}
-									<div className='flex flex-col transition duration-400 rounded-[10px] [corner-shape:bevel]'>
+									<div className='flex flex-col rounded-[10px] transition duration-400 [corner-shape:bevel]'>
 										{project?.websiteLink && (
 											<a
 												href={project?.websiteLink?.url}
 												target='_blank'
 												rel='noopener noreferrer'
-												className='cursor-pointer tracking-[0.04em] text-sm hover:text-highlight-light transition duration-400 py-2 flex justify-center'
+												className='flex cursor-pointer justify-center py-2 text-sm tracking-[0.04em] transition duration-400 hover:text-highlight-light'
 											>
 												{project?.websiteLink?.label || '-'}
 											</a>
@@ -63,7 +60,7 @@ export const Works = () => {
 												href={rl?.url}
 												target='_blank'
 												rel='noopener noreferrer'
-												className='cursor-pointer tracking-[0.04em] text-sm hover:text-highlight-light transition duration-400 py-2 flex justify-center'
+												className='flex cursor-pointer justify-center py-2 text-sm tracking-[0.04em] transition duration-400 hover:text-highlight-light'
 											>
 												{rl?.label || '-'}
 											</a>
@@ -74,12 +71,13 @@ export const Works = () => {
 						})}
 					</div>
 
-					<div className='flex justify-center w-full'>
+					<div className='flex w-full justify-center'>
 						<button
 							onClick={() => {
 								navigate('/');
 							}}
-							className='group hover:border-highlight font-normal text-sm tracking-wide gap-0.5 cursor-pointer flex justify-center items-center border-b pr-1.5 pb-1 ml-1.5 transition duration-150'
+							type='button'
+							className='group ml-1.5 flex cursor-pointer items-center justify-center gap-0.5 border-b pr-1.5 pb-1 font-normal text-sm tracking-wide transition duration-150 hover:border-highlight'
 						>
 							<Icon
 								icon='material-symbols:keyboard-arrow-right'
@@ -90,7 +88,7 @@ export const Works = () => {
 					</div>
 				</div>
 
-				<div className='border-l border-white/5'></div>
+				<div className='border-white/5 border-l' />
 			</main>
 		</div>
 	);
