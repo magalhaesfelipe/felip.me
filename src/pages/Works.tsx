@@ -65,6 +65,18 @@ export const Works = () => {
 												{rl?.label || '-'}
 											</a>
 										))}
+
+										{project?.repoLinks?.map((rl) => (
+											<a
+												key={rl.url}
+												href={rl?.url}
+												target='_blank'
+												rel='noopener noreferrer'
+												className='flex cursor-pointer justify-center py-2 text-sm tracking-[0.04em] transition duration-400 hover:text-highlight-light'
+											>
+												{rl?.label || '-'}
+											</a>
+										))}
 									</div>
 								</div>
 							);
