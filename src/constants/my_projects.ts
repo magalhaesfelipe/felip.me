@@ -2,6 +2,7 @@ import { LogoTonegrid } from '../assets/LogoTonegrid';
 
 export const myProjects = [
 	{
+		id: 'project-1',
 		title: 'Tonegrid',
 		description: 'Pretty heatmap tracker for desktop and the web',
 		icon: LogoTonegrid,
@@ -13,8 +14,10 @@ export const myProjects = [
 				url: 'https://github.com/RGM-79NGM/tonegrid',
 			},
 		],
+		techStack: ['React 19.0', 'Typescript', 'TailwindCSS'],
 	},
 	{
+		id: 'project-2',
 		title: 'Elit Wallpapers',
 		description: 'A high quality, meticulously curated, wallpapers platform',
 		icon: 'boxicons:image-alt',
@@ -29,8 +32,10 @@ export const myProjects = [
 				url: 'https://github.com/magalhaesfelipe/elit-wallpapers',
 			},
 		],
+		techStack: ['React 19.0', 'Typescript', 'TailwindCSS'],
 	},
 	{
+		id: 'project-3',
 		title: 'Mangazine',
 		description: 'A reading media platform. Tracking your favorite reads',
 		icon: 'carbon:book',
@@ -45,8 +50,16 @@ export const myProjects = [
 				url: 'https://github.com/magalhaesfelipe/mangazine',
 			},
 		],
+		techStack: [
+			'ExpressJS',
+			'React',
+			'Typescript',
+			'TailwindCSS',
+			'Vanilla CSS',
+		],
 	},
 	{
+		id: 'project-4',
 		title: 'Toge Theme',
 		description:
 			'Dark Neovim colorscheme forged in the reflection of Bonsai trees',
@@ -62,6 +75,13 @@ export const myProjects = [
 				label: 'VS Code',
 				url: 'https://github.com/magalhaesfelipe/toge-theme-vscode',
 			},
+		],
+		techStack: [
+			'ExpressJS',
+			'React',
+			'Typescript',
+			'TailwindCSS',
+			'Vanilla CSS',
 		],
 	},
 ];
