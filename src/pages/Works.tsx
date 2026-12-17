@@ -10,17 +10,54 @@ export const Works = () => {
 			<main className='relative isolate z-10 grid w-full grid-cols-[7%_1fr_7%] after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:z-20 after:border-base-darker after:border-b'>
 				<div />
 
-				<div className='flex flex-col items-center gap-15 p-[10%] pt-[5%]'>
+				<div className='flex flex-col items-center gap-15 p-[6%] pt-[5%]'>
 					<div className='grid w-full grid-cols-3 gap-5 *:border *:border-white/5'>
 						{/* Cards */}
 						{myProjects.map((project) => {
 							return (
 								<div
 									key={project.id}
-									className='group/outer hover:-translate-y-2 grid grid-rows-[1fr_1.5fr_1fr] items-center justify-center gap-1 rounded-[20px] p-5 transition duration-400 [corner-shape:bevel] hover:scale-105'
+									className='group/outer hover:-translate-y-2 relative grid grid-rows-[1fr_1.5fr_1fr] items-center justify-center gap-1 rounded-[20px] p-5 transition duration-400 [corner-shape:bevel] hover:scale-105'
 								>
+									<div className='absolute top-0 flex w-full items-center justify-between px-5 pt-5'>
+										<div>
+											{project?.websiteLink && (
+												<div className='flex items-center justify-center gap-2'>
+													<a
+														href={project?.websiteLink?.url}
+														target='_blank'
+														title='Official website'
+														rel='noopener noreferrer'
+														className='flex cursor-pointer justify-center text-sm tracking-[0.04em] transition duration-400 hover:text-highlight-light'
+													>
+														<Icon
+															icon='uix-sharp:news-website-search'
+															className='size-5'
+														/>
+													</a>
+												</div>
+											)}
+										</div>
+
+										<div className='flex items-center justify-center gap-4'>
+											{project?.repoLinks?.map((rl) => (
+												<a
+													key={rl.url}
+													href={rl?.url}
+													target='_blank'
+													rel='noopener noreferrer'
+													className='flex cursor-pointer justify-center text-sm tracking-[0.04em] transition duration-400 hover:text-highlight-light'
+													title={rl?.label || '-'}
+												>
+													<Icon icon={rl.icon} className='size-5' />
+												</a>
+											))}
+										</div>
+									</div>
+
 									<div className='flex flex-col items-center gap-2 px-3'>
-										<h3 className='font-playfair font-semibold text-[17px] text-highlight-dark uppercase tracking-[0.2em] transition duration-400 group-hover/outer:text-highlight-light'>
+										{/* Title */}
+										<h3 className='flex items-center gap-2 font-playfair font-semibold text-[17px] text-highlight-dark uppercase tracking-[0.2em] transition duration-400 group-hover/outer:text-highlight-light'>
 											{project?.title || '-'}
 										</h3>
 
@@ -43,40 +80,16 @@ export const Works = () => {
 
 									{/* Buttons */}
 									<div className='flex flex-col rounded-[10px] transition duration-400 [corner-shape:bevel]'>
-										{project?.websiteLink && (
-											<a
-												href={project?.websiteLink?.url}
-												target='_blank'
-												rel='noopener noreferrer'
-												className='flex cursor-pointer justify-center py-2 text-sm tracking-[0.04em] transition duration-400 hover:text-highlight-light'
-											>
-												{project?.websiteLink?.label || '-'}
-											</a>
-										)}
-
-										{project?.repoLinks?.map((rl) => (
-											<a
-												key={rl.url}
-												href={rl?.url}
-												target='_blank'
-												rel='noopener noreferrer'
-												className='flex cursor-pointer justify-center py-2 text-sm tracking-[0.04em] transition duration-400 hover:text-highlight-light'
-											>
-												{rl?.label || '-'}
-											</a>
-										))}
-
-										{project?.repoLinks?.map((rl) => (
-											<a
-												key={rl.url}
-												href={rl?.url}
-												target='_blank'
-												rel='noopener noreferrer'
-												className='flex cursor-pointer justify-center py-2 text-sm tracking-[0.04em] transition duration-400 hover:text-highlight-light'
-											>
-												{rl?.label || '-'}
-											</a>
-										))}
+										<div className='grid w-full grid-cols-3 items-center justify-center gap-px text-xs'>
+											{project?.techStack?.map((tck) => (
+												<div
+													key={tck}
+													className=' flex justify-center bg-white/10 py-1 tracking-[0.04em] transition duration-400 hover:bg-white/20'
+												>
+													{tck || '-'}
+												</div>
+											))}
+										</div>
 									</div>
 								</div>
 							);
