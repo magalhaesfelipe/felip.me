@@ -7,14 +7,15 @@ export const myProjects = [
 		description: 'Pretty heatmap tracker for desktop and the web',
 		icon: LogoTonegrid,
 		isCustomIcon: true,
-		websiteLink: { label: 'togegrid.com', url: 'https://tonegrids.com' },
+		websiteLink: { label: 'togegrid.com', url: 'https://tonegrid.com' },
 		repoLinks: [
 			{
 				label: 'GitHub',
 				url: 'https://github.com/RGM-79NGM/tonegrid',
+				icon: 'akar-icons:github-fill',
 			},
 		],
-		techStack: ['React 19.0', 'Typescript', 'TailwindCSS'],
+		techStack: ['Rust', 'Typescript', 'React', 'Tauri', 'TailwindCSS'],
 	},
 	{
 		id: 'project-2',
@@ -30,9 +31,10 @@ export const myProjects = [
 			{
 				label: 'GitHub',
 				url: 'https://github.com/magalhaesfelipe/elit-wallpapers',
+				icon: 'akar-icons:github-fill',
 			},
 		],
-		techStack: ['React 19.0', 'Typescript', 'TailwindCSS'],
+		techStack: ['React', 'Typescript', 'TailwindCSS'],
 	},
 	{
 		id: 'project-3',
@@ -74,14 +76,9 @@ export const myProjects = [
 			{
 				label: 'VS Code',
 				url: 'https://github.com/magalhaesfelipe/toge-theme-vscode',
+				icon: 'akar-icons:github-fill',
 			},
 		],
-		techStack: [
-			'ExpressJS',
-			'React',
-			'Typescript',
-			'TailwindCSS',
-			'Vanilla CSS',
-		],
+		techStack: ['Lua', 'TypeScript', 'JavaScript', 'Vanilla CSS'],
 	},
 ];
