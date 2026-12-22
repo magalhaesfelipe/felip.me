@@ -50,6 +50,7 @@ export const myProjects = [
 			{
 				label: 'GitHub',
 				url: 'https://github.com/magalhaesfelipe/mangazine',
+				icon: 'akar-icons:github-fill',
 			},
 		],
 		techStack: [
@@ -72,6 +73,7 @@ export const myProjects = [
 			{
 				label: 'Neovim',
 				url: 'https://github.com/magalhaesfelipe/toge-theme-neovim',
+				icon: 'akar-icons:github-fill',
 			},
 			{
 				label: 'VS Code',
